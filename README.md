@@ -31,6 +31,7 @@
 - [Moxion GIF Tools](https://moxion.ai/gif-tools) — Browser-side GIF compressor, resizer, cropper, and converter (video/GIF, WebP/GIF). No upload required.
 - [ILoveIMG](https://www.iloveimg.com) — Batch GIF crop, resize, compress, convert.
 - [GIPHY GIF Maker](https://giphy.com/create/gifmaker) — Create GIFs from images, videos, or URLs. Direct publish to GIPHY.
+- [PixelArtHive](https://pixelarthive.com/gif-to-sprite-sheet) — Converts an animated GIF into a PNG sprite sheet locally in the browser.
 
 ## GIF Compressors & Optimizers
 
